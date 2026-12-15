@@ -21,17 +21,19 @@ type AppPriceNaming string
 // List of AppPriceNaming
 const (
 	APPPRICENAMING_FREE AppPriceNaming = "Free"
-	APPPRICENAMING_PREMIUM AppPriceNaming = "Premium"
 	APPPRICENAMING_PRO AppPriceNaming = "Pro"
-	APPPRICENAMING_ENTERPRISE AppPriceNaming = "Enterprise"
+	APPPRICENAMING_MAX AppPriceNaming = "Max"
+	APPPRICENAMING_ULTRA AppPriceNaming = "Ultra"
+	APPPRICENAMING_BUSINESS AppPriceNaming = "Business"
 )
 
 // All allowed values of AppPriceNaming enum
 var AllowedAppPriceNamingEnumValues = []AppPriceNaming{
 	"Free",
-	"Premium",
 	"Pro",
-	"Enterprise",
+	"Max",
+	"Ultra",
+	"Business",
 }
 
 func (v *AppPriceNaming) UnmarshalJSON(src []byte) error {
